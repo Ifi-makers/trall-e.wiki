@@ -26,4 +26,6 @@ TODO needs more detailed specs.
 # Wood
 
 For a prototype? TODO
-And screws!
+And screws! (nails?)
+
+TODO consider carbon fiber
