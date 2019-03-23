@@ -25,3 +25,9 @@ Just say "Hi. I want in." to anyone in this organization.
 
 Or, pick an issue and start working on it:
 https://github.com/Ifi-makers/trall-e/issues
+
+### Issues and tasks
+
+* List of all tasks: https://github.com/Ifi-makers/trall-e/issues
+* The project is divided into milestones: https://github.com/Ifi-makers/trall-e/milestones
+* An overview categorized after profession: https://github.com/Ifi-makers/trall-e/projects/1
