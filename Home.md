@@ -17,3 +17,11 @@ This is an electric vehicle made to serve multiple purposes:
 
 It has a flat shape, almost like a manhole cover.
 Two wheels provide propulsion (optionally, belts are being concidered).
+
+## Contributing - Wanna join?
+
+Get in touch.
+Just say "Hi. I want in." to anyone in this organization.
+
+Or, pick an issue and start working on it:
+https://github.com/Ifi-makers/trall-e/issues
