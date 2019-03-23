@@ -9,9 +9,10 @@ Everything is a work in progress, so nothing is final!
 ## About the project
 
 This is an electric vehicle made to serve multiple purposes:
-* Stand on it and ride it around
-* Helping hand when carrying things
-* Autonomous security guard
+* Carrying-help
+* Segway
+* Security guard
+* Lawn mower
 * Your imagination is the only limit
 
 It has a flat shape, almost like a manhole cover.
