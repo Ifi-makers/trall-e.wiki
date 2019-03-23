@@ -1,4 +1,4 @@
-(describe necessary parts here)
+This document is for planning what parts we need to acquire.
 
 # Hub motor
 
