@@ -1,3 +1,4 @@
+Capabilities of the vehicle (preferable sorted by priority):
 1. It should move forwards
 2. Be controllable by remote control or app
 3. Capable of turning
