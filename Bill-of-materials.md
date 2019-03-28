@@ -18,6 +18,8 @@ This document is for planning what parts we need to acquire.
   * Svingbare: https://www.ajprodukter.no/lager-industri/transport-og-loft/hjul/luftgummihjul/458733-19433738.wf?productId=19433767
 * Frame: D bygger i helga
 
+![photo of draft dimensions](./img/dimensions-draft.jpg)
+
 # TODO sort old shit
 
 * https://www.biltema.no/fritid/hage/luftgummihjul/svingbart-luftgummihjul-2000016587
