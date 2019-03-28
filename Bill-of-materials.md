@@ -29,3 +29,20 @@ For a prototype? TODO
 And screws! (nails?)
 
 TODO consider carbon fiber
+
+# R & D planlegging
+
+* Motorcontroller: Forslag fra S
+  * Parallell effort: R tester enkle ESC fra pizza-hoverboard
+  * Bullet plugs: Har det på sonen? 6stk?
+* Battery: S eller sonen har batterier?
+  * TODO hvilke specs er minimum?
+* Wheel/Motor: Vi har det på sonen
+* Hjuloppheng
+  * Alluminium custom gaffel
+  * Vinkelbeslag fra biltema https://www.biltema.no/bygg/byggbeslag/vinkelbeslag/vinkelbeslag-2000017274
+  * TODO trenger å bestelli og kutte
+* Skruer og muttere: TODO hvor stor er hubmotor aksling?
+* Støttehjul
+  * Svingbare: https://www.ajprodukter.no/lager-industri/transport-og-loft/hjul/luftgummihjul/458733-19433738.wf?productId=19433767
+* Frame: D bygger i helga
