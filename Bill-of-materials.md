@@ -11,7 +11,7 @@ This document is for planning what parts we need to acquire.
 * Wheel/Motor: Vi har det på sonen
   * How strong is strong enough?
   * What's the rating of the wheels at sonen? TODO
-  * [250 watt is "small"](http://www.ebikeschool.com/torque-arm-need-one/) for an electric bicycle wheel?
+  * For an electric bicycle wheel [250 watt is "small"](http://www.ebikeschool.com/torque-arm-need-one/). 750 are also used on bikes.
 * Hjuloppheng
   * Alluminium custom gaffel (TODO bilde av tegningen)
   * [Vinkelbeslag fra biltema](https://www.biltema.no/bygg/byggbeslag/vinkelbeslag/vinkelbeslag-2000017274)
