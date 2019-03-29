@@ -23,6 +23,10 @@ This document is for planning what parts we need to acquire.
 
 ![photo of draft dimensions](./img/dimensions-draft.jpg)
 
+Knowledge links:
+
+* [Torque arms](http://www.ebikeschool.com/torque-arm-need-one/)
+
 # TODO sort old shit
 
 * https://www.biltema.no/fritid/hage/luftgummihjul/svingbart-luftgummihjul-2000016587
