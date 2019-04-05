@@ -12,7 +12,7 @@
   * TODO hvor stor er hubmotor aksling?
   * D har mutter med mothakke-gjenger?
 * Støttehjul
-  * https://www.ajprodukter.no/lager-industri/transport-og-loft/hjul/luftgummihjul/458733-19433738.wf?productId=19433767
+  * Kanskje disse? https://www.ajprodukter.no/lager-industri/transport-og-loft/hjul/luftgummihjul/458733-19433738.wf?productId=19433767
 * Frame: D bygger i helga
 
 ![photo of draft dimensions](./img/dimensions-draft.jpg)
