@@ -16,9 +16,3 @@
 * Frame: D bygger i helga
 
 ![photo of draft dimensions](./img/dimensions-draft.jpg)
-
-Knowledge links:
-
-* Three phase motor communication https://www.electric-skateboard.builders/t/the-difference-between-motors-commutation-bldc-vs-foc-trapeziodal-sinosuidal/3002
-* [Torque arms](http://www.ebikeschool.com/torque-arm-need-one/)
-* For an electric bicycle wheel [250 watt is "small"](http://www.ebikeschool.com/torque-arm-need-one/). 1500 W are also used on bikes.
