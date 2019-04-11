@@ -1,7 +1,8 @@
 # Parts list
 
 * Motorcontroller
-  * 2stk https://www.ebay.com/itm/10S-36V-Electric-Skateboard-Controller-Dual-Motor-Drive-w-Remote-ESC-Substitute/173674346424
+  * 4stk https://www.aliexpress.com/item/Hglrc-Flipsky-Fsesc-V6-6-60A-Esc-With-Aluminium-Case-For-Electric-Skateboard-Rc-Car-Boat/32995863622.html
+  * 2stk https://www.aliexpress.com/item/Upgraded-24V-29-4V-36V-6S-7S-10S-Dual-Drive-Controller-hub-motor-ESC-Substitute-for/32954867113.html
 * Battery: S eller sonen har batterier?
   * TODO hvilke specs er minimum?
 * Wheel/Motor
