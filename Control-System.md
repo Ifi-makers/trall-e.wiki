@@ -1,4 +1,6 @@
-This page details: 1) motor's electrical wiring, 2) speed signaling, 3) turning and steering, 4) user input (joystick, microcontroller, etc), 5) spatial navigation, and related topics
+This page details: 1) motor's electrical wiring, 2) speed signaling, 3) turning and steering, 4) user input (joystick, microcontroller, etc), 5) spatial navigation, and related topics.
+
+Here are TODOs (some done, some pending):
 
 
 
@@ -46,10 +48,9 @@ This is a first step in making a fun autonomous vehicle!
 
 
 
-# TODOs
+# Map a room
 
-* Control logic interface:
-  Joystick input translate to to wheels (rotate around own axis etc)
-* Motor controller actuation:
-  Rollin' rollin' rollin', use remote controller and let it rip
-* Map room using vectors
+How to represent and on-the-go build a map of a room?
+
+The vehicle could know (by collision detection, user commands, etc) where walls are (or other obstructions).
+Given a start vector `x₀` and a stopping point`x₁` (plus stopping point xₙ and so on), how do you reconcile that into a coherent map?
