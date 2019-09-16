@@ -2,12 +2,21 @@ This page details: 1) motor's electrical wiring, 2) speed signaling, 3) turning 
 
 
 
-# Hubmotor + SkateboardController
+# Hubmotor + Skateboard Controller (Done!)
 
-Done!
+It was easy to hook batteries up to the [ESCs](https://www.aliexpress.com/item/32954867113.html), use the included controllers, and go!
 
-It was easy to hook batteries up to the ESCs, use the included controllers, and go!
+We could even ride it.
 (TODO upload the video and link here)
+
+
+
+# ESC + RC Remote Controller
+
+Use RC Remote or Arduino to control [ESC](https://www.aliexpress.com/item/32995863622.html).
+
+This is because we need to know the most important details of controlling the hub motors.
+In the future one might want the possibility of controlling from _any_ user input (phone, computer, rc remote, etc).
 
 
 
