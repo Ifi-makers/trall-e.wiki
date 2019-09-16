@@ -9,6 +9,8 @@ It was easy to hook batteries up to the [ESCs](https://www.aliexpress.com/item/3
 We could even ride it.
 (TODO upload the video and link here)
 
+![](img/dejavu.png)
+
 
 
 # ESC + RC Remote Controller
