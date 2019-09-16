@@ -1,4 +1,4 @@
-# Parts list
+# Parts list (possibly not up to date. We have purchased parts)
 
 * Motorcontroller
   * 4stk https://www.aliexpress.com/item/Hglrc-Flipsky-Fsesc-V6-6-60A-Esc-With-Aluminium-Case-For-Electric-Skateboard-Rc-Car-Boat/32995863622.html
