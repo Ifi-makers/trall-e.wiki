@@ -38,6 +38,14 @@ And how do we best make these parameters tweakable to ones taste?
 
 
 
+# Sensors + Wall Detect
+
+Slam a bunch 'o sensors around all sides and detect when you hit a wall.
+
+This is a first step in making a fun autonomous vehicle!
+
+
+
 # TODOs
 
 * Control logic interface:
