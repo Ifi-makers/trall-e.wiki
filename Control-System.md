@@ -22,6 +22,22 @@ In the future one might want the possibility of controlling from _any_ user inpu
 
 
 
+# User input -> Wheels control
+
+Do the math.
+How does input values (e.g. joystick) translate to 2 wheels capable of different speeds and directions?
+
+Thoughts:
+For a 2D input of `ix,iy ∈ [-1.0, 1.0] | x²+y²=1` how do we map it to `ox,oy ∈ [-1.0, 1.0]`?
+
+    f(-1,    0)    ?= [  -1, 1]
+    f( 0,    1)    ?= [   1, 1]
+    f( 0.71, 0.71) ?= [ 0.5, 1]
+
+And how do we best make these parameters tweakable to ones taste?
+
+
+
 # TODOs
 
 * Control logic interface:
