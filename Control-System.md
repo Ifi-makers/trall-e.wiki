@@ -30,7 +30,7 @@ Do the math.
 How does input values (e.g. joystick) translate to 2 wheels capable of different speeds and directions?
 
 Thoughts:
-For a 2D input of `ix,iy ∈ [-1.0, 1.0] | x²+y²=1` how do we map it to `ol,or ∈ [-1.0, 1.0]`?
+For a 2D input of `ix,iy ∈ [-1.0, 1.0] | x²+y²<1` how do we map it to `ol,or ∈ [-1.0, 1.0]`?
 
     f(-1,    0)    ?= [  -1, 1]
     f( 0,    1)    ?= [   1, 1]
