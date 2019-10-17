@@ -32,3 +32,15 @@
 ## Fruit-Picker
 
 (plucking apples, strawberries, whatever)
+
+
+# -e
+
+TOP
+- Trall-e
+- Løft-e
+- Stig-e
+- Projiser-e
+- Lytt-e
+- Trygg-e
+- Hjemm-e
