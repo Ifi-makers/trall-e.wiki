@@ -1,3 +1,17 @@
+# Requirements for Modules
+
+Playing with axioms, to see if combinatorics can be used to brute force all solutions:
+
+* ∃ vehicle as separate unit
+* ∃ module as separate unit
+* Module can be toggled: Attached to vehicle or not
+* When attached, it doesn't unintentionally de-attach
+* (De)Attaching is fast and simple
+
+
+
+# Old Speculations
+
 Capabilities of the vehicle (preferable sorted by priority):
 1. It should move forwards
 2. Be controllable by remote control or app
