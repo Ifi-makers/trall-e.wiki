@@ -14,3 +14,10 @@
 
 ## Vacuuming
 ![Using trall-e for shopping](img/hoover.png)
+
+## Poop-Scoop
+(dog poop picker)
+
+## Playmate
+
+(programmable bot for kids. With funny eyes and stuff)
