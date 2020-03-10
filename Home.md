@@ -1,4 +1,4 @@
-Welcome to the trall-e wiki!
+Welcome to the Trall-E wiki!
 
 This wiki contain details on materials, parts, schematics and whatnot.
 
