@@ -5,6 +5,7 @@
   * 2 x https://www.aliexpress.com/item/Upgraded-24V-29-4V-36V-6S-7S-10S-Dual-Drive-Controller-hub-motor-ESC-Substitute-for/32954867113.html
 * Battery: 
   * 4 x 6S Lipo 14000MAH
+* Battery charger
 * Hubmotor:
   * https://www.aliexpress.com/store/product/5-inch-5inch-BLDC-double-shaft-brushless-gearless-hub-motor-for-scooter-skateboard-motor-phub-52/1470068_32679618229.html
   * Alternatively: https://www.aliexpress.com/store/product/4-inch-double-shaft-brushless-electric-scooter-hub-motor-phub-29a/1470068_32523583494.html
