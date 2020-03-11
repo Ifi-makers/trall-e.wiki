@@ -14,7 +14,11 @@ Vi desited å legge planene i kors og gjøre et samarbeid. Dermed ble prosjektet
 
 An modulare and electric vehicle made for us for fun.
 
+![72567752_567133174033938_651813548330057728_n](https://user-images.githubusercontent.com/16984702/76415974-7fe44080-639a-11ea-9116-72beafd506a3.jpg)
+
 An electric vehicle made for MECS forskningsgruppe - med et formål om å hjelpe eldre mennesker hjemme.
+
+![IMG_20191021_160110](https://user-images.githubusercontent.com/16984702/76416039-9a1e1e80-639a-11ea-9649-2d68de3a47a9.jpg)
 
 
 This is an electric vehicle made to serve multiple purposes:
@@ -25,8 +29,6 @@ This is an electric vehicle made to serve multiple purposes:
 * Your imagination is the only limit
 
 It has a flat shape, almost like a manhole cover.
-Two wheels provide propulsion (optionally, belts are being concidered).
-
 
 ### Issues and tasks
 
