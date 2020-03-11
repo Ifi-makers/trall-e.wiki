@@ -28,8 +28,6 @@ This is an electric vehicle made to serve multiple purposes:
 * Lawn mower
 * Your imagination is the only limit
 
-It has a flat shape, almost like a manhole cover.
-
 ### Issues and tasks
 
 * List of all tasks: https://github.com/Ifi-makers/trall-e/issues
