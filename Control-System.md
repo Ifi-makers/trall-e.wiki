@@ -49,7 +49,7 @@ Slam a bunch 'o sensors around all sides and detect when you hit a wall.
 
 This is a first step in making a fun autonomous vehicle!
 
-
+It was tested and it worked, but we had no time to implement it.
 
 # Map a room
 
