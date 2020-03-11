@@ -22,7 +22,8 @@ Use RC Remote or Arduino to control [ESC](https://www.aliexpress.com/item/329958
 This is because we need to know the most important details of controlling the hub motors.
 In the future one might want the possibility of controlling from _any_ user input (phone, computer, rc remote, etc).
 
-![](https://drive.google.com/drive/folders/1KDVgakCBphMBdZ5hUXOcBjVUvIyvxLgN)
+![74362773_392901134953552_3622018368225148928_n](https://user-images.githubusercontent.com/16984702/76409310-7b198f80-638e-11ea-8fd4-a7e26a0e2855.jpg)
+
 
 
 
