@@ -8,6 +8,7 @@ Trall-e
 ![IMG_20190919_152229](https://user-images.githubusercontent.com/16984702/76416873-2da41f00-639c-11ea-91f8-8ea55f753754.jpg)
 
 
+People at IFI was interestedin our vehicle!
 ![IMG_20190919_154834](https://user-images.githubusercontent.com/16984702/76416876-2f6de280-639c-11ea-9b30-e324774334f6.jpg)
 
 
